@@ -1,0 +1,41 @@
+MDMachine BALANCE 2.7.28 -- Install
+A&E Concepts
+https://mdmachine.audio  |  support@mdmachine.audio
+
+Check the download first: compare the zip's SHA-256 with SHA256SUMS.txt.
+  Windows: certutil -hashfile <zip file> SHA256
+  macOS:   shasum -a 256 <zip file>
+
+WINDOWS (10/11, x64)
+
+1. Unzip the download.
+2. Copy Win/VST3/BALANCE.vst3 (the whole folder) to
+   C:\Program Files\Common Files\VST3\
+3. Optional CLAP: copy Win/CLAP/BALANCE.clap to
+   C:\Program Files\Common Files\CLAP\
+4. Optional standalone: run Win/Standalone/BALANCE.exe from anywhere. No installer.
+5. Rescan plugins in your DAW. BALANCE appears under "MDMachine" or "A&E Concepts".
+6. The binaries are not code-signed. If Windows SmartScreen shows "Windows protected
+   your PC", click "More info", then "Run anyway".
+
+MACOS (Apple silicon and Intel)
+
+1. Unzip the download. In Terminal use  ditto -xk <zip file> <folder>  ; plain unzip
+   can drop the run permission on the standalone app. Finder and Archive Utility are fine.
+2. Copy each bundle to its folder:
+     Mac/AU/BALANCE.component    to ~/Library/Audio/Plug-Ins/Components/
+     Mac/VST3/BALANCE.vst3       to ~/Library/Audio/Plug-Ins/VST3/
+     Mac/CLAP/BALANCE.clap       to ~/Library/Audio/Plug-Ins/CLAP/  (create the folder if missing)
+     Mac/Standalone/BALANCE.app  runs from anywhere
+3. The builds are ad-hoc signed and not notarized, so macOS blocks them until you clear
+   the quarantine flag. In Terminal:
+
+     xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/BALANCE.component
+     xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/BALANCE.vst3
+     xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/CLAP/BALANCE.clap
+
+   Run the same command on BALANCE.app wherever you put it.
+4. Restart your DAW and rescan. In Logic Pro open Logic > Settings > Plug-in Manager
+   and choose "Reset & Rescan All".
+
+Known issues are listed in known_issues.txt inside each zip.

@@ -1,0 +1,43 @@
+MDMAchine BALANCE 2.7.28 -- Licence
+Copyright (c) 2026 Alexander Allan d/b/a MDMAchine Audio. All rights reserved.
+https://mdmachine.audio  |  support@mdmachine.audio
+
+BALANCE is freeware. It needs no licence file, no account and no activation.
+
+1. USE
+You may use BALANCE freely, at no cost, in personal and commercial audio and music
+production.
+
+2. REDISTRIBUTION
+You may share and redistribute the UNMODIFIED official BALANCE release archives at zero
+cost, provided that you:
+  (a) credit MDMAchine (Alexander Allan d/b/a MDMAchine Audio);
+  (b) keep this LICENSE.txt and the README intact; and
+  (c) link back to https://mdmachine.audio.
+You may not sell BALANCE, bundle it with anything you charge for, or distribute modified
+or repacked binaries.
+
+3. NO REVERSE ENGINEERING
+BALANCE is provided as binaries only; the source code is not licensed to you. You may not
+reverse engineer, decompile, disassemble or modify BALANCE, or attempt to derive its
+source code from the binaries, except to the extent this restriction is expressly
+prohibited by applicable law.
+
+4. THIRD-PARTY COMPONENTS
+BALANCE includes third-party software and SDKs (including VST3, CLAP and JUCE). Their
+notices must be preserved, and they remain under their own terms.
+
+BALANCE 2.7.28 and later embed two typefaces under the SIL Open Font License 1.1:
+Inter (Copyright 2016 The Inter Project Authors, https://github.com/rsms/inter) and
+JetBrains Mono (Copyright 2020 The JetBrains Mono Project Authors,
+https://github.com/JetBrains/JetBrainsMono). The full licence texts are in the ThirdParty folder
+of the download (OFL_Inter.txt, OFL_JetBrainsMono.txt).
+
+5. NO WARRANTY
+BALANCE is provided "AS IS", without warranty of any kind, express or implied, including
+the warranties of merchantability, fitness for a particular purpose and non-infringement.
+To the extent the law allows, the author is not liable for any loss or damage arising from
+the use of, or inability to use, BALANCE.
+
+6. GOVERNING LAW
+This licence is governed by the laws of the Commonwealth of Massachusetts, USA.
