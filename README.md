@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="docs/images/header.svg" alt="BALANCE: stereo and dynamics reference meter" width="900">
+</p>
+
+<p align="center">
+  <img src="docs/images/balance_mark.svg" alt="BALANCE" width="316">
+</p>
+
 # BALANCE
 
 Free stereo and dynamics reference meter for mixing and mastering, from MDMAchine Audio.
